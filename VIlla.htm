@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Villa Listing Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+    body {
+      line-height: 1.6;
+    }
+    header {
+      background: rgba(0,0,0,0.6);
+      color: white;
+      padding: 1rem 5%;
+      position: absolute;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+    }
+    header nav a {
+      margin: 0 10px;
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.4);
+      z-index: 1;
+    }
+    .hero-content {
+      z-index: 2;
+      max-width: 700px;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+    .hero button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #ff5722;
+      border: none;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    .section {
+      padding: 4rem 5%;
+    }
+    .features {
+      display: flex;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .feature-box {
+      flex: 1;
+      background: #f7f7f7;
+      padding: 2rem;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .feature-box img {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 1rem;
+    }
+    .properties {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+    .property-card {
+      border: 1px solid #eee;
+      border-radius: 10px;
+      overflow: hidden;
+      background: white;
+    }
+    .property-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .property-card .content {
+      padding: 1rem;
+    }
+    .property-card h4 {
+      margin-bottom: 0.5rem;
+    }
+    .map-contact {
+      display: flex;
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    .map {
+      flex: 1;
+    }
+    .contact-form {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .contact-form input, .contact-form textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      width: 100%;
+    }
+    .contact-form button {
+      background: #ff5722;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 4px;
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>Villa</h2>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Properties</a>
+      <a href="#">Agents</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Hurry! Get The Best Villa For You</h1>
+      <button>Explore Now</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Best Apartment & Sea View</h2>
+    <div class="features">
+      <div class="feature-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/69/69524.png" alt="Home Icon">
+        <h4>2500+ Villas</h4>
+      </div>
+      <div class="feature-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/724/724664.png" alt="Phone Icon">
+        <h4>Contact Support</h4>
+      </div>
+      <div class="feature-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/1256/1256650.png" alt="Payment Icon">
+        <h4>Easy Payment</h4>
+      </div>
+      <div class="feature-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/535/535285.png" alt="Security Icon">
+        <h4>High Security</h4>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Our Properties</h2>
+    <div class="properties">
+      <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="villa">
+        <div class="content">
+          <h4>Modern Villa</h4>
+          <p>$2,500,000 - 3 Beds, 2 Baths</p>
+        </div>
+      </div>
+      <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994" alt="villa">
+        <div class="content">
+          <h4>Luxury House</h4>
+          <p>$3,100,000 - 4 Beds, 3 Baths</p>
+        </div>
+      </div>
+      <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be" alt="villa">
+        <div class="content">
+          <h4>Sea Side Villa</h4>
+          <p>$1,850,000 - 2 Beds, 2 Baths</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Get In Touch With Our Agents</h2>
+    <div class="map-contact">
+      <div class="map">
+        <iframe src="https://maps.google.com/maps?q=miami&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+      <form class="contact-form">
+        <label>Your Name: <input type="text"></label>
+        <label>Email: <input type="email"></label>
+        <label>Message: <textarea rows="5"></textarea></label>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Villa Listings. All rights reserved.</p>
+  </footer>
+</body>
+</html>
